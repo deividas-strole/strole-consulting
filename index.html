@@ -835,6 +835,20 @@
     footer { padding: 24px; flex-direction: column; align-items: flex-start; }
     .form-row { grid-template-columns: 1fr; }
   }
+  /* Claude Academy credentials */
+  #certifications { scroll-margin-top: 72px; }
+  #certifications .section-header { margin-bottom: 24px; }
+  .consult-credential-intro { color: var(--text2); max-width: 760px; margin-bottom: 32px; }
+  .consult-credential-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .consult-credential { background: var(--surface); border: 1px solid var(--border2); padding: 18px; display: flex; flex-direction: column; min-width: 0; transition: border-color .2s; }
+  .consult-credential:hover { border-color: var(--accent); }
+  .consult-credential img { display: block; width: 100%; height: auto; margin-bottom: 16px; }
+  .consult-credential-title { font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 700; line-height: 1.4; margin-bottom: 8px; }
+  .consult-credential-issuer { font-size: 12px; color: var(--text2); margin-bottom: 16px; }
+  .consult-credential-link { color: var(--accent); font-size: 12px; text-decoration: underline; text-underline-offset: 4px; margin-top: auto; align-self: flex-start; }
+  .consult-credential-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  @media (max-width: 900px) { .consult-credential-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .consult-credential-grid { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -852,6 +866,7 @@
     <li><a href="#services">Services</a></li>
     <li><a href="#expertise">Expertise</a></li>
     <li><a href="#about">About</a></li>
+    <li><a href="#certifications">Credentials</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
   <a href="#contact" class="nav-cta">Get In Touch</a>
@@ -991,7 +1006,12 @@
   <div class="service-title">Equipment Sales & Sourcing</div>
   <div class="service-desc">Supply and procure computers, components, and technology products — new and refurbished — at competitive pricing. From a single part to a full office build-out.</div>
 </div>
-
+      <div class="service-card reveal">
+        <div class="service-num">07</div>
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 12h6M12 9v6M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>
+        <div class="service-title">AI Integration &amp; Business Automation</div>
+        <div class="service-desc">Build AI-powered applications, intelligent agents, API integrations, and automated workflows tailored to business needs, with attention to reliability, permissions, and human oversight.</div>
+      </div>
     </div>
   </div>
 </section>
@@ -1088,6 +1108,14 @@
           <span class="tech-pill">Smart Home</span>
           <span class="tech-pill">Security</span>
           <span class="tech-pill">Data Recovery</span>
+          <span class="tech-pill">Anthropic Claude</span>
+          <span class="tech-pill">Claude Code</span>
+          <span class="tech-pill">Generative AI</span>
+          <span class="tech-pill">Model Context Protocol (MCP)</span>
+          <span class="tech-pill">AI Agents</span>
+          <span class="tech-pill">API Integration</span>
+          <span class="tech-pill">Prompt Engineering</span>
+          <span class="tech-pill">Workflow Automation</span>
         </div>
       </div>
       <div class="timeline reveal">
@@ -1111,6 +1139,80 @@
   </div>
 </section>
 
+<!-- PROFESSIONAL CREDENTIALS -->
+<section class="section" id="certifications" aria-labelledby="credentials-heading">
+  <div class="section-inner">
+    <div class="section-header">
+      <span class="section-num">04 —</span>
+      <h2 class="section-title" id="credentials-heading">AI &amp; Professional Certifications</h2>
+      <div class="section-line"></div>
+    </div>
+    <p class="consult-credential-intro">Deividas Strole has completed 10 Anthropic Claude Academy courses covering AI application development, tool integration, agentic workflows, evaluation, and responsible enterprise adoption. These credentials support a practical approach to AI integration and business automation. Each badge links to its individual credential verification page.</p>
+    <div class="consult-credential-grid">
+<article class="consult-credential">
+                    <img src="public/images/certifications/anthropic/ai-fluency-framework-foundations.webp" alt="Claude Academy course completion badge: AI Fluency: Framework and Foundations" width="800" height="586" loading="lazy" decoding="async">
+                    <h3 class="consult-credential-title">AI Fluency: Framework and Foundations</h3>
+                    <p class="consult-credential-issuer">Anthropic</p>
+                    <a class="consult-credential-link" href="https://academy.claude.com/verify/c846770a1d1cfc213ef832bf59ddf802" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
+<article class="consult-credential">
+                    <img src="public/images/certifications/anthropic/ai-capabilities-and-limitations.webp" alt="Claude Academy course completion badge: AI Capabilities and Limitations" width="800" height="586" loading="lazy" decoding="async">
+                    <h3 class="consult-credential-title">AI Capabilities and Limitations</h3>
+                    <p class="consult-credential-issuer">Anthropic</p>
+                    <a class="consult-credential-link" href="https://academy.claude.com/verify/bcaa315693964b70cd42c2a89d61c081" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
+<article class="consult-credential">
+                    <img src="public/images/certifications/anthropic/building-effective-human-agent-teams.webp" alt="Claude Academy course completion badge: Building Effective Human-Agent Teams (Beta)" width="800" height="586" loading="lazy" decoding="async">
+                    <h3 class="consult-credential-title">Building Effective Human-Agent Teams (Beta)</h3>
+                    <p class="consult-credential-issuer">Anthropic</p>
+                    <a class="consult-credential-link" href="https://academy.claude.com/verify/31626626e89977c457bad71ea0370de9" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
+<article class="consult-credential">
+                    <img src="public/images/certifications/anthropic/claude-code-in-action.webp" alt="Claude Academy course completion badge: Claude Code in Action" width="800" height="586" loading="lazy" decoding="async">
+                    <h3 class="consult-credential-title">Claude Code in Action</h3>
+                    <p class="consult-credential-issuer">Anthropic</p>
+                    <a class="consult-credential-link" href="https://academy.claude.com/verify/0e48e9c60e601d5c58084cbf33b49f46" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
+<article class="consult-credential">
+                    <img src="public/images/certifications/anthropic/introduction-to-model-context-protocol.webp" alt="Claude Academy course completion badge: Introduction to Model Context Protocol" width="800" height="586" loading="lazy" decoding="async">
+                    <h3 class="consult-credential-title">Introduction to Model Context Protocol</h3>
+                    <p class="consult-credential-issuer">Anthropic</p>
+                    <a class="consult-credential-link" href="https://academy.claude.com/verify/3714b381029aee11759f78a982347319" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
+<article class="consult-credential">
+                    <img src="public/images/certifications/anthropic/model-context-protocol-advanced-topics.webp" alt="Claude Academy course completion badge: Model Context Protocol: Advanced Topics" width="800" height="586" loading="lazy" decoding="async">
+                    <h3 class="consult-credential-title">Model Context Protocol: Advanced Topics</h3>
+                    <p class="consult-credential-issuer">Anthropic</p>
+                    <a class="consult-credential-link" href="https://academy.claude.com/verify/fcf98dc7f110ef1676b6ed4cfeff3afe" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
+<article class="consult-credential">
+                    <img src="public/images/certifications/anthropic/deploying-claude-enterprise-with-confidence.webp" alt="Claude Academy course completion badge: Deploying Claude Enterprise with Confidence: The Five Decisions That Shape Your Rollout" width="800" height="586" loading="lazy" decoding="async">
+                    <h3 class="consult-credential-title">Deploying Claude Enterprise with Confidence: The Five Decisions That Shape Your Rollout</h3>
+                    <p class="consult-credential-issuer">Anthropic</p>
+                    <a class="consult-credential-link" href="https://academy.claude.com/verify/96b9da8850b3464d1e42e624b5c976c3" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
+<article class="consult-credential">
+                    <img src="public/images/certifications/anthropic/tool-use-with-the-messages-api.webp" alt="Claude Academy course completion badge: Tool Use with the Messages API" width="800" height="586" loading="lazy" decoding="async">
+                    <h3 class="consult-credential-title">Tool Use with the Messages API</h3>
+                    <p class="consult-credential-issuer">Anthropic</p>
+                    <a class="consult-credential-link" href="https://academy.claude.com/verify/65f95036f12d0b508a3693c1a3974608" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
+<article class="consult-credential">
+                    <img src="public/images/certifications/anthropic/introduction-to-evals.webp" alt="Claude Academy course completion badge: Introduction to Evals" width="800" height="586" loading="lazy" decoding="async">
+                    <h3 class="consult-credential-title">Introduction to Evals</h3>
+                    <p class="consult-credential-issuer">Anthropic</p>
+                    <a class="consult-credential-link" href="https://academy.claude.com/verify/11e18bba6de5e3c29e94d0efcaee891c" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
+<article class="consult-credential">
+                    <img src="public/images/certifications/anthropic/introduction-to-claude-cowork.webp" alt="Claude Academy course completion badge: Introduction to Claude Cowork" width="800" height="586" loading="lazy" decoding="async">
+                    <h3 class="consult-credential-title">Introduction to Claude Cowork</h3>
+                    <p class="consult-credential-issuer">Anthropic</p>
+                    <a class="consult-credential-link" href="https://academy.claude.com/verify/dd344430b58d65d765a2beb0d747a735" target="_blank" rel="noopener noreferrer">Verify credential <span aria-hidden="true">↗</span></a>
+                </article>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section class="contact-section section" id="contact">
   <div class="contact-inner">
@@ -1118,7 +1220,7 @@
       <p class="about-label">Get In Touch</p>
       <h2 class="contact-headline">Let's solve your <span class="accent">tech</span> problems.</h2>
       <p class="contact-sub">
-        Have a hardware issue, network to set up, or needing to purchase IT hardware? Reach out and let's
+        Have a hardware issue, network to set up, AI integration project, or IT equipment needs? Reach out and let's
         discuss how I can help — with 25+ years of hands-on experience behind every solution.
       </p>
       <div class="contact-items">
@@ -1258,6 +1360,7 @@
       <option value="Ongoing Technical Support">
         Ongoing Technical Support
       </option>
+      <option value="AI Integration &amp; Business Automation">AI Integration &amp; Business Automation</option>
       <option value="Other">Other</option>
     </select>
   </div>
